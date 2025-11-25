@@ -1,0 +1,9 @@
+{
+  "extender_type": "agent",
+  "extender_file": "perlyite_agent.so",
+  "ax_file": "ax_config.axs",
+
+  "agent_name": "perlyite",
+  "agent_watermark": "506f6c72",
+  "listeners": [ "PerlyiteHTTP"]
+}
